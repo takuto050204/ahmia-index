@@ -106,6 +106,13 @@
         }
       },
 
+      "clean_content": {
+        "type": "text",
+        "analyzer": "raw_plain"
+      },
+
+      "content_hash": {"type": "keyword"},
+
       "domain": { "type": "keyword" },
 
       "content_type": { "type": "keyword" },
